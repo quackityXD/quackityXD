@@ -19,7 +19,7 @@
   
 ˗ˏˋ[𝕃𝕒𝕤𝕥.𝕗𝕞](https://www.last.fm/es/user/alanbirdy)ˎˊ˗ ___ .˚✮ [ℝ𝕖𝕟𝕥𝕣𝕪](https://rentry.co/QuackityXD) ✮˚. ‎___ ₊‧꒰[𝕋𝕚𝕜𝕋𝕠𝕜](https://www.tiktok.com/@jessebpinkmans)꒱₊.
 
-ꉂ`[𝕊𝕥𝕣𝕒𝕨𝕡𝕒𝕘𝕖](https://alanbellamy.atabook.org/)𖦹. ___ ꒰১[𝕊𝕚𝕘𝕟 𝔸𝕥𝕒](https://alanbellamy.atabook.org/)໒꒱
+ꉂ`[𝕊𝕥𝕣𝕒𝕨𝕡𝕒𝕘𝕖](https://alanbellamy.straw.page/)𖦹. ___ ꒰১[𝕊𝕚𝕘𝕟 𝔸𝕥𝕒](https://alanbellamy.atabook.org/)໒꒱
  </div>
 
 <p align="center">
